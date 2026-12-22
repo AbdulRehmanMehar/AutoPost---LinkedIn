@@ -64,6 +64,13 @@ A self-hosted multi-platform social media automation tool with AI-powered conten
 - Groq API key
 - Resend API key (for email alerts)
 
+### Clone the Repository
+
+```bash
+git clone https://github.com/AbdulRehmanMehar/AutoPost---LinkedIn.git
+cd AutoPost---LinkedIn
+```
+
 ### Environment Setup
 
 Copy `.env.example` to `.env` and configure:
